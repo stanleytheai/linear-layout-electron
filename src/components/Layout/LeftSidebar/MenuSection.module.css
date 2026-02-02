@@ -1,0 +1,50 @@
+.section {
+  margin-bottom: var(--spacing-sm);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  width: 100%;
+  padding: var(--spacing-xs) var(--spacing-lg);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
+.header.collapsible {
+  cursor: pointer;
+}
+
+.header.collapsible:hover {
+  color: var(--color-text-secondary);
+}
+
+.chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.chevron.collapsed {
+  transform: rotate(0deg);
+}
+
+.chevron:not(.collapsed) {
+  transform: rotate(90deg);
+}
+
+.title {
+  flex: 1;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}

@@ -1,0 +1,42 @@
+.resizer {
+  position: absolute;
+  z-index: var(--z-resizer);
+  background: transparent;
+  transition: background-color var(--transition-fast);
+}
+
+.resizer:hover,
+.resizer.active {
+  background-color: var(--color-accent);
+}
+
+.horizontal {
+  width: var(--resizer-width);
+  height: 100%;
+  top: 0;
+  cursor: col-resize;
+}
+
+.vertical {
+  height: var(--resizer-width);
+  width: 100%;
+  left: 0;
+  cursor: row-resize;
+}
+
+.handle {
+  position: absolute;
+  background: transparent;
+}
+
+.horizontal .handle {
+  width: 12px;
+  height: 100%;
+  left: -4px;
+}
+
+.vertical .handle {
+  height: 12px;
+  width: 100%;
+  top: -4px;
+}
